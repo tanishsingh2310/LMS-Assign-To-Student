@@ -74,7 +74,7 @@ define([], function() {
                 var newset=now.mode==='all'?users.filter(u=>!u.inactive).map(u=>u.id):now.students;
                 var added=newset.filter(id=>!contains(oldset,id)).length, removed=oldset.filter(id=>!contains(newset,id)).length;
                 var warning=add(root,'div',undefined,'ats-warning');add(warning,'strong','Confirm assignment changes');
-                add(warning,'p','Students added: '+added+' | Students removed: '+removed+'. Existing attempts, submissions and grades will not be deleted by this plugin. Removed students may lose access.');
+                add(warning,'p','Students added: '+added+' | Students removed: '+removed+'. Existing attempts, submissions and grades will not be deleted by this setting. Removed students may lose access.');
                 checkbox(warning,'Confirm these assignment changes',state.confirmed,function(on){state.confirmed=on;sync();});
             }
             sync();
