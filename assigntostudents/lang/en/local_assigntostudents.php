@@ -1,0 +1,19 @@
+<?php
+$string['pluginname'] = 'Assign to Students';
+$string['assigntostudents:manage'] = 'Configure activity student assignments';
+$string['section'] = 'Assign to Students';
+$string['selection'] = 'Assignment type and students (required)';
+$string['required'] = 'Select an assignment type and, where applicable, at least one eligible student.';
+$string['permission'] = 'You do not have permission to configure student assignments. Ask an administrator to allow Assign to Students.';
+$string['availabilitydisabled'] = 'Student assignment requires the activity availability feature and the Assign to Students access condition to be enabled. Contact an administrator.';
+$string['invalidselection'] = 'The selection contains invalid students or batches. Refresh the settings and try again.';
+$string['stale'] = 'Student assignments changed since this form opened. Reload the page before saving.';
+$string['confirm'] = 'Confirm your student assignment changes before saving.';
+$string['jsrequired'] = 'The student selector requires JavaScript. If it does not load, contact your administrator.';
+$string['privacy:metadata:student'] = 'Students assigned to activities.';
+$string['privacy:metadata:history'] = 'Audit of student assignment changes.';
+$string['privacy:metadata:cmid'] = 'The activity identifier.';
+$string['privacy:metadata:userid'] = 'The student identifier.';
+$string['privacy:metadata:actorid'] = 'The user who made the change.';
+$string['privacy:metadata:action'] = 'The type of assignment change.';
+$string['privacy:metadata:timecreated'] = 'The time the change was made.';
